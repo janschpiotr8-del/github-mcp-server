@@ -26,7 +26,19 @@ as a Go module. After this change is merged, a new release such as `v2.0.1` must
 be tagged from a commit containing the corrected module path. Until then,
 consumers can use a pseudo-version from a commit containing this change.
 
----
+---{
+  "v": "KVPF-1",
+  "hashAlg": "sha256",
+  "canon": "JCS",
+  "verifierUrl": "https://phi.network/verify/474004875-42be62fc50",
+  "verifierBaseUrl": "https://phi.network/verify",
+  "verifierSlug": "474004875-42be62fc50",
+  "pulse": 474004875,
+  "kaiSignature": "42be62fc50",
+  "kaiSignatureShort": "42be62fc50",
+  "phiKey": "—",
+  "proofCapsule": null
+}
 
 ## Remote GitHub MCP Server
 
